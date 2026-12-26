@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>✍️ Word Counter for SEO — by Shahzad Iqbal</title>
+<meta name="description" content="Count words, characters and reading time live.">
+<style>*{box-sizing:border-box}body{font-family:system-ui,Segoe UI,Roboto,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;padding:24px;display:flex;justify-content:center}
+.card{background:#1e293b;border-radius:16px;padding:28px;max-width:640px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+h1{margin:0 0 6px;font-size:26px}.sub{color:#94a3b8;margin:0 0 20px}
+label{display:block;margin:14px 0 6px;font-weight:600;font-size:14px}
+input,textarea,select{width:100%;padding:11px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;font-size:15px}
+button{background:#f97316;color:#fff;border:0;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;margin-top:16px}
+button:hover{background:#ea580c}button.ghost{background:#334155}
+.out{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:14px;margin-top:16px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,monospace;font-size:13px;min-height:20px}
+.big{font-size:64px;text-align:center;margin:18px 0}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+.foot{text-align:center;color:#64748b;font-size:13px;margin-top:22px}.foot a{color:#fb923c}
+canvas{display:block;margin:0 auto}</style></head><body><div class="card">
+<h1>✍️ Word Counter for SEO</h1><p class="sub">Count words, characters and reading time live.</p>
+<label>Your text</label><textarea id="x" rows="9" placeholder="Start typing or paste your content..." oninput="go()"></textarea>
+<div class="out" id="o">Words: 0</div>
+<p class="foot">Built by <a href="https://github.com/Shahzad232">Shahzad Iqbal</a> · SEO Expert + Coder since 2022 · ⭐ Star & follow on GitHub!</p>
+</div><script>function go(){const t=document.getElementById('x').value;
+const words=t.trim()?t.trim().split(/\s+/).length:0;
+const sentences=(t.match(/[.!?]+/g)||[]).length;
+document.getElementById('o').textContent=`Words: ${words}\nCharacters: ${t.length} (without spaces: ${t.replace(/\s/g,'').length})\nSentences: ${sentences}\nParagraphs: ${t.trim()?t.trim().split(/\n\s*\n/).length:0}\nReading time: ${(words/200).toFixed(1)} min\nSpeaking time: ${(words/130).toFixed(1)} min`;}</script></body></html>
